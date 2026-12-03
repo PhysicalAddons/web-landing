@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html class="not-ready dark artwork-root" style="--bg: #010101" lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Credits — Physical Atmosphere²</title>
+  <meta name="description" content="The published work, shaders, papers and data Physical Atmosphere² is built on." />
+  <link rel="canonical" href="https://www.physicaladdons.com/physical-atmosphere/credits/" />
+  <link rel="icon" href="/favicon.ico" sizes="32x32" />
+  <link rel="icon" type="image/svg+xml" sizes="any" href="/assets/images/favicon.svg" />
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://www.physicaladdons.com/blog/main.min.css" />
+  <link rel="stylesheet" href="/submit-your-artwork/artwork.css" />
+  <link rel="stylesheet" href="/legal/legal.css" />
+  <script defer data-domain="physicaladdons.com" src="/js/script.js"></script>
+  <meta name="theme-color" content="#010101" />
+</head>
+<body class="artwork-body text-black dark:text-white">
+  <header class="site-header">
+    <nav class="nav-primary nav-primary--closed" aria-label="Primary">
+      <a class="nav-primary__logo" href="https://www.physicaladdons.com/psa/" aria-label="Physical Addons">
+        <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" fill="none" aria-hidden="true">
+          <path
+            fill="currentColor"
+            d="m266.669 400.001 133.333-66.666V216.668l-133.333 66.667v116.666ZM133.333 0 0 66.667V400l133.333-66.667v-66.666h133.334L400 200V0H133.333Zm0 100h133.334v66.667H133.333V100Z"
+          />
+        </svg>
+      </a>
+      <button
+        class="nav-primary__toggle"
+        aria-controls="primary-nav-links"
+        aria-expanded="false"
+        aria-label="Toggle primary navigation"
+        type="button"
+      >
+        <svg class="ham" viewBox="0 0 100 100" width="64" aria-hidden="true">
+          <path class="ham__line ham__line--top" d="m 70,33 h -40 c 0,0 -8.5,-0.149796 -8.5,8.5 0,8.649796 8.5,8.5 8.5,8.5 h 20 v -20"></path>
+          <path class="ham__line ham__line--middle" d="m 70,50 h -40"></path>
+          <path class="ham__line ham__line--bottom" d="m 30,67 h 40 c 0,0 8.5,0.149796 8.5,-8.5 0,-8.649796 -8.5,-8.5 -8.5,-8.5 h -20 v 20"></path>
+        </svg>
+      </button>
+      <div class="nav-primary__collapse" id="primary-nav-links">
+        <div class="nav-primary__main">
+          <a href="https://www.physicaladdons.com/pco/" class="nav-primary__link">Planets</a>
+          <a href="https://www.physicaladdons.com/psa/" class="nav-primary__link">Atmosphere</a>
+          <a href="https://www.physicaladdons.com/pow/" class="nav-primary__link">Oceans</a>
+        </div>
+        <div class="nav-primary__secondary">
+          <a href="/blog/" class="nav-primary__link nav-primary__link--muted">Blog</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="artwork" id="top">
+    <div class="artwork-main">
+      <header class="artwork-hero" aria-labelledby="legal-hero-title">
+        <h1 class="artwork-hero__title" id="legal-hero-title">Credits</h1>
+        <p class="artwork-hero__subtitle">Physical Atmosphere²</p>
+      </header>
+
+      <div class="legal">
+        <article class="legal__text">
+          <p>Physical Atmosphere² stands on a lot of published work. The atmosphere
+          and cloud renderer was developed Shadertoy-first. Its atmospheric core
+          grew out of FordPerfect's single-scattering shader. Many more
+          techniques, formulas and ideas come from the sources listed here, or
+          were checked against them. Thank you all.</p>
+          <h2 id="shader-code-used-directly">Shader code used directly</h2>
+          <ul>
+          <li>
+          <p><strong>Single scattering atmosphere - FordPerfect</strong> (Public Domain /
+            Unlicense)
+            <a target="_blank" rel="noopener" href="https://www.shadertoy.com/view/X3fXRn">https://www.shadertoy.com/view/X3fXRn</a>
+            The foundation the whole atmosphere is built on: the single-scattering
+            integrator design, the analytic optical-depth approximation, the
+            planet-shadow segment splitting, the Mie phase parameterization and
+            the turbidity to Mie conversion. Parts of it are still in our code
+            unchanged.</p>
+          </li>
+          <li>
+          <p><strong>Gaussian Airmass</strong>
+            <a target="_blank" rel="noopener" href="https://www.shadertoy.com/view/4XSGzW">https://www.shadertoy.com/view/4XSGzW</a>
+            The erf/erfcx approximations and Gaussian line-segment integrals
+            behind the analytic airmass integrals.</p>
+          </li>
+          <li>
+          <p><strong>Bubble integral</strong>
+            <a target="_blank" rel="noopener" href="https://www.shadertoy.com/view/lcByRy">https://www.shadertoy.com/view/lcByRy</a>
+            Also part of the analytic airmass integrals.</p>
+          </li>
+          <li>
+          <p><strong>Moon - Bartosz Ciechanowski</strong>
+            <a target="_blank" rel="noopener" href="https://ciechanow.ski/moon/">https://ciechanow.ski/moon/</a>
+            Our Moon is a port of the interactive article's moon renderer: the
+            octahedral color and height maps, the cone-traced surface, the terrain
+            self-shadow, the normal reconstruction and the Hapke shading. Adapted
+            to our units, eclipses and earthshine.</p>
+          </li>
+          <li>
+          <p><strong>three-geospatial - Shota Matsuda (MIT License, © 2024)</strong>
+            <a target="_blank" rel="noopener" href="https://github.com/takram-design-engineering/three-geospatial">https://github.com/takram-design-engineering/three-geospatial</a>
+            The cloud pipeline follows the structure of its clouds package: the
+            order of weather, macro shape, detail shape and density profile. The
+            noise atlas layout and several parameter conventions also come from
+            there.</p>
+          </li>
+          <li>
+          <p><strong>Tileable value + Worley noise - Sébastien Hillaire (MIT)</strong>
+            The cloud shape and detail noise is built on his tileable 3D noise
+            utilities, as also used by three-geospatial.</p>
+          </li>
+          <li>
+          <p><strong>Perlin noise - GLM (<code>gtc/noise</code>), © G-Truc / Christophe Riccio (MIT)</strong>,
+            itself derived from <strong>webgl-noise by Ashima Arts / Stefan Gustavson</strong>
+            (MIT). Inlined in our noise code.</p>
+          </li>
+          <li>
+          <p><strong>Saturn texture - Solar System Scope</strong> (CC BY 4.0)
+            <a target="_blank" rel="noopener" href="https://www.solarsystemscope.com/textures/">https://www.solarsystemscope.com/textures/</a>
+            <code>blend/textures/saturn_surface.jpg</code>, the 2k surface map, calibrated to
+            Saturn's geometric albedo.</p>
+          </li>
+          <li>
+          <p><strong>Blue-noise dither texture</strong>
+            <code>blend/textures/blue_noise.png</code> is the 1024 x 1024 blue-noise texture
+            distributed as Shadertoy's stock media asset, as listed at
+            <a target="_blank" rel="noopener" href="https://shadertoyunofficial.wordpress.com/2019/07/23/shadertoy-media-files/">https://shadertoyunofficial.wordpress.com/2019/07/23/shadertoy-media-files/</a>.
+            A small crop of it is also stored in the alpha channel of
+            <code>turbulence.png</code>.</p>
+          </li>
+          </ul>
+          <h2 id="techniques-ideas-adapted">Techniques &amp; ideas adapted</h2>
+          <ul>
+          <li>
+          <p><strong>Kitten Space Agency (KSA) - RocketWerkz</strong> (public development shaders)
+            The shipped <code>blend/textures/saturn_rings.png</code> is their Saturn ring
+            strip (<code>Core/Textures/Planets/Saturn/Rings.png</code>) from the same public
+            development files. The Saturn ring shading is ported from their
+            <code>RingShading.glsl</code> / <code>2dRings.comp</code>: the analytic slab scattering and
+            the dual-HG phase. Several renderer strategies were studied from and
+            inspired by the KSA cloud and atmosphere shaders: the precomputed
+            ambient-irradiance LUT, the series-compensated early exit of the cloud
+            march, tricubic light-cache filtering, analytic weather-map cloud
+            shadows and the raymarched-to-2D orbit fade.</p>
+          </li>
+          <li>
+          <p><strong>Nubis (Andrew Schneider, Guerrilla Games)</strong> - SIGGRAPH "Advances in
+            Real-Time Rendering" series, esp. <em>Nubis³: Methods for Real-Time
+            Volumetric Cloudscapes</em> (2023).
+            The precomputed cloud lighting grid, directional ambient occlusion,
+            the ambient probability term and the "inner glow" multiple-scattering
+            approximation.</p>
+          </li>
+          <li>
+          <p><strong>Space Glider - Christian Schüler</strong> (Shadertoy)
+            The multiple-scattering ideas our analytic approximation grew from,
+            and the march "sprint" that grows the step once a ray is nearly
+            opaque. His scattering calibration was also used to cross-check ours.</p>
+          </li>
+          <li>
+          <p><strong>Skybolt Engine - Matthew Paul Reid</strong>
+            <a target="_blank" rel="noopener" href="https://github.com/Prograda/Skybolt">https://github.com/Prograda/Skybolt</a>
+            The cloud-coverage remap with a soft knee, used in the weather
+            sampler.</p>
+          </li>
+          <li>
+          <p><strong>Frostbite - Sébastien Hillaire</strong>, <em>Physically Based Sky, Atmosphere
+            and Cloud Rendering in Frostbite</em> (SIGGRAPH 2016 course).
+            Energy-conserving analytic integration of scattering over a march
+            segment.</p>
+          </li>
+          <li>
+          <p><strong>Horizon: Zero Dawn / earlier Nubis talks (Schneider &amp; Vos)</strong> - the
+            general weather-map-driven cloudscape model the layer system builds on.</p>
+          </li>
+          <li>
+          <p><strong>Jack Tollenaar</strong> - <em>Volumetric cloud rendering</em> article
+            (<a target="_blank" rel="noopener" href="https://www.jacktollenaar.top/articles/clouds.html">https://www.jacktollenaar.top/articles/clouds.html</a>): used to review
+            and validate the adaptive-stepping design.</p>
+          </li>
+          <li>
+          <p><strong>Cumulus - rubenaryo</strong> (<a target="_blank" rel="noopener" href="https://github.com/rubenaryo/Cumulus">https://github.com/rubenaryo/Cumulus</a>):
+            surveyed during the light-grid performance work.</p>
+          </li>
+          <li>
+          <p><strong>Eric Bruneton</strong> - <em>Precomputed Atmospheric Scattering</em> (EGSR 2008)
+            and its modern implementations: the multiple-scattering model our
+            analytic approximation is calibrated against, and the sky-irradiance
+            conventions used by the cloud ambient.</p>
+          </li>
+          <li>
+          <p><strong>Unreal Engine auto exposure - Epic Games</strong> and <strong>Unity HDRP
+            Exposure override</strong>
+            <a target="_blank" rel="noopener" href="https://www.unrealengine.com/en-US/tech-blog/how-epic-games-is-handling-auto-exposure-in-4-25">https://www.unrealengine.com/en-US/tech-blog/how-epic-games-is-handling-auto-exposure-in-4-25</a>
+            <a target="_blank" rel="noopener" href="https://dev.epicgames.com/documentation/en-us/unreal-engine/auto-exposure-in-unreal-engine">https://dev.epicgames.com/documentation/en-us/unreal-engine/auto-exposure-in-unreal-engine</a>
+            <a target="_blank" rel="noopener" href="https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/manual/Override-Exposure.html">https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/manual/Override-Exposure.html</a>
+            Our Auto exposure follows three conventions from these. It meters a
+            percentile band of the luminance histogram, not the mean. It uses a
+            compensation curve, so dark scenes stay dark. It adapts faster toward
+            light than toward dark. The implementation is our own.</p>
+          </li>
+          </ul>
+          <h2 id="papers-data">Papers &amp; data</h2>
+          <ul>
+          <li>
+          <p><strong>Nishita, Sirai, Tadamura &amp; Nakamae</strong> (1993), <em>Display of the Earth
+            Taking into Account Atmospheric Scattering</em> (SIGGRAPH '93) - the
+            foundational single-scattering planetary atmosphere model.</p>
+          </li>
+          <li>
+          <p><strong>B. T. Draine</strong> (2003), <em>Scattering by Interstellar Dust Grains</em> - the
+            Draine phase function used by the cloud direct/indirect/backscatter
+            lobes; hybrid parameterization informed by <strong>Jendersie &amp; d'Eon</strong> (2023),
+            <em>An Approximate Mie Scattering Function for Fog and Cloud Rendering</em>.</p>
+          </li>
+          <li>
+          <p><strong>Hess, Koepke &amp; Schult</strong> (1998), <em>Optical Properties of Aerosols and
+            Clouds (OPAC)</em> - the aerosol profile coefficient tables behind the
+            turbidity/profile aerosol model.</p>
+          </li>
+          <li>
+          <p><strong>Ciddor</strong> (1996), <em>Refractive index of air: new equations for the
+            visible and near infrared</em> - air refractive index in the Rayleigh model.</p>
+          </li>
+          <li>
+          <p><strong>H. Neckel &amp; D. Labs</strong> (1994), <em>Solar limb darkening 1986–1990 (λλ 303
+            to 1099 nm)</em>, Solar Physics 153, 91–114 - the limb-darkening
+            polynomial of the sun's disc.</p>
+          </li>
+          <li>
+          <p><strong>Jarzynski &amp; Olano</strong> (2020), <em>Hash Functions for GPU Rendering</em> (JCGT) -
+            the hash behind the white-noise sample jitter.</p>
+          </li>
+          <li>
+          <p><strong>Wyman, Sloan &amp; Shirley</strong> (2013), <em>Simple Analytic Approximations to
+            the CIE XYZ Color Matching Functions</em>, Journal of Computer Graphics
+            Techniques (JCGT) 2(2) - the multi-lobe Gaussian fit of the CIE 1931
+            color-matching functions.</p>
+          </li>
+          <li>
+          <p><strong>NOAA GFS / NOMADS</strong> - the live weather data (cloud water, cloud
+            fractions, precipitation rate) behind the global cloud map generator.</p>
+          </li>
+          <li>
+          <p>The droplet Mie phase table was computed for this project from Mie
+            theory.</p>
+          </li>
+          </ul>
+          <h2 id="blender">Blender</h2>
+          <ul>
+          <li>The offscreen renderer is built entirely on Blender's <code>gpu</code> Python API.</li>
+          </ul>
+          <h2 id="nasa-earth-and-sky-maps">NASA Earth and sky maps</h2>
+          <p>The Ground and Stars sections use public-domain NASA imagery. The 8 km
+          Earth maps ship with the addon in <code>blend/textures/earth_nasa/</code>,
+          unmodified. The 4k Milky Way map ships in <code>blend/textures/sky_nasa/</code>,
+          re-saved in a smaller file format with the image unchanged. Other
+          months, the 2 km maps and the larger Milky Way maps download on demand.
+          NASA asks for a credit line; these are theirs:</p>
+          <ul>
+          <li><strong>ETOPO 2022</strong> (the 16-bit height maps, built from the 60 arc-second
+            ice-surface grid) - NOAA National Centers for
+            Environmental Information. 2022: ETOPO 2022 15 Arc-Second Global Relief
+            Model. NOAA National Centers for Environmental Information.
+            <a target="_blank" rel="noopener" href="https://doi.org/10.25921/fd45-gt74">https://doi.org/10.25921/fd45-gt74</a>. Its user guide: "ETOPO tiles are
+            freely available to use for all private, academic, or commercial
+            purposes".</li>
+          <li>
+          <p><strong>Deep Star Maps 2020</strong> (the Milky Way background, without the
+            Hipparcos / Tycho stars) - "NASA/Goddard Space Flight Center Scientific
+            Visualization Studio. Gaia DR2: ESA/Gaia/DPAC".
+            <a target="_blank" rel="noopener" href="https://svs.gsfc.nasa.gov/4851/">https://svs.gsfc.nasa.gov/4851/</a></p>
+          </li>
+          <li>
+          <p><strong>Blue Marble Next Generation</strong> (2004 monthly composites, 8 km and
+            2 km) - "NASA Earth Observatory image by Reto Stöckli, using MODIS data
+            from NASA GSFC". <a target="_blank" rel="noopener" href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/">https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/</a></p>
+          </li>
+          <li><strong>Black Marble 2016</strong> (night lights) - "NASA Earth Observatory images by
+            Joshua Stevens, using Suomi NPP VIIRS data from Miguel Román, NASA's
+            Goddard Space Flight Center". <a target="_blank" rel="noopener" href="https://science.nasa.gov/earth/earth-observatory/earth-at-night/">https://science.nasa.gov/earth/earth-observatory/earth-at-night/</a></li>
+          <li><strong>GEBCO_08 topography and bathymetry</strong> (8-bit, 8 km, combined here into
+            one 16-bit height map) - "Imagery by Jesse Allen, NASA's Earth
+            Observatory, using data from the General Bathymetric Chart of the Oceans
+            (GEBCO) produced by the British Oceanographic Data Centre".
+            <a target="_blank" rel="noopener" href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/topography-bathymetry-maps/">https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/topography-bathymetry-maps/</a></li>
+          </ul>
+        </article>
+
+        <aside class="legal__aside">
+          <nav class="legal__nav" aria-label="On this page">
+            <h2 class="legal__nav-title">On this page</h2>
+            <a href="#shader-code-used-directly">Shader code used directly</a>
+            <a href="#techniques-ideas-adapted">Techniques &amp; ideas adapted</a>
+            <a href="#papers-data">Papers &amp; data</a>
+            <a href="#blender">Blender</a>
+            <a href="#nasa-earth-and-sky-maps">NASA Earth and sky maps</a>
+          </nav>
+          <nav class="legal__nav" aria-label="Related documents">
+            <h2 class="legal__nav-title">Related</h2>
+            <a href="/physical-atmosphere/license/">License</a>
+            <a href="/physical-atmosphere/third-party-licenses/">Third-party licenses</a>
+          </nav>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      setTimeout(function () {
+        document.documentElement.classList.remove("not-ready");
+      }, 10);
+
+      var navPrimary = document.querySelector(".nav-primary");
+      var btnMenu = document.querySelector(".nav-primary__toggle");
+      if (navPrimary && btnMenu) {
+        btnMenu.addEventListener("click", function () {
+          var isExpanded = btnMenu.getAttribute("aria-expanded") === "true";
+          var nextState = !isExpanded;
+          btnMenu.setAttribute("aria-expanded", nextState ? "true" : "false");
+          navPrimary.classList.toggle("nav-primary--open", nextState);
+          navPrimary.classList.toggle("nav-primary--closed", !nextState);
+          document.body.classList.toggle("navigation-active", nextState);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
