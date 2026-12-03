@@ -18,6 +18,19 @@
     <loc>https://www.physicaladdons.com/contact/</loc>
     <priority>0.6</priority>
   </url>
+  <!-- Legal (web-landing) -->
+  <url>
+    <loc>https://www.physicaladdons.com/physical-atmosphere/license/</loc>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.physicaladdons.com/physical-atmosphere/third-party-licenses/</loc>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.physicaladdons.com/physical-atmosphere/credits/</loc>
+    <priority>0.3</priority>
+  </url>
   <!-- Blog -->
   <url>
     <loc>https://www.physicaladdons.com/blog/</loc>

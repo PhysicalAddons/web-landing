@@ -110,6 +110,25 @@
 	status = 200
 	force = true
 
+# Physical Atmosphere² legal pages (in this repo)
+[[redirects]]
+	from = "/physical-atmosphere/license/*"
+	to = "/legal/physical-atmosphere/license/index.html"
+	status = 200
+	force = true
+
+[[redirects]]
+	from = "/physical-atmosphere/third-party-licenses/*"
+	to = "/legal/physical-atmosphere/third-party-licenses/index.html"
+	status = 200
+	force = true
+
+[[redirects]]
+	from = "/physical-atmosphere/credits/*"
+	to = "/legal/physical-atmosphere/credits/index.html"
+	status = 200
+	force = true
+
 # Physical Atmosphere² (new product) — docs built with base /physical-atmosphere/,
 # but deployed at the root of web-pa.netlify.app, so the prefix is stripped here.
 [[redirects]]
