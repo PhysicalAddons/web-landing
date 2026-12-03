@@ -112,20 +112,20 @@
 
 # Physical Atmosphere² legal pages (in this repo)
 [[redirects]]
-	from = "/physical-atmosphere/license/*"
-	to = "/legal/physical-atmosphere/license/index.html"
+	from = "/physical-atmosphere/license/"
+	to = "/legal/physical-atmosphere/license/"
 	status = 200
 	force = true
 
 [[redirects]]
-	from = "/physical-atmosphere/third-party-licenses/*"
-	to = "/legal/physical-atmosphere/third-party-licenses/index.html"
+	from = "/physical-atmosphere/third-party-licenses/"
+	to = "/legal/physical-atmosphere/third-party-licenses/"
 	status = 200
 	force = true
 
 [[redirects]]
-	from = "/physical-atmosphere/credits/*"
-	to = "/legal/physical-atmosphere/credits/index.html"
+	from = "/physical-atmosphere/credits/"
+	to = "/legal/physical-atmosphere/credits/"
 	status = 200
 	force = true
 
